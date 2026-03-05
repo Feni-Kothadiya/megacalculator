@@ -1,0 +1,141 @@
+.calculatorPanel,
+.resultPanel {
+  border: 1px solid #d5dfeb;
+  background: #f8fbff;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+.calculatorPanel h2,
+.resultPanel h2 {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 1.02rem;
+  color: #0f172a;
+  margin-bottom: 0.2rem;
+}
+
+.modeToggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+
+.modeToggle button {
+  border: 1px solid #c9d8eb;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 0.84rem;
+  font-weight: 700;
+  padding: 0.5rem;
+  cursor: pointer;
+}
+
+.modeToggle .activeTab {
+  background: #dbeafe;
+  border-color: #93c5fd;
+  color: #1d4ed8;
+}
+
+.form label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-top: 0.75rem;
+}
+
+.form input {
+  width: 100%;
+  border: 1px solid #c8d5e5;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  padding: 0.7rem 0.75rem;
+  margin-top: 0.35rem;
+  color: #0f172a;
+  background: #ffffff;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.16);
+}
+
+.form button {
+  width: 100%;
+  margin-top: 1rem;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.95rem;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+.form button:hover {
+  background: #1d4ed8;
+}
+
+.placeholder {
+  margin-top: 0.7rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #475569;
+}
+
+.error {
+  margin-top: 0.7rem;
+  color: #b91c1c;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+.resultTitle {
+  margin-top: 0.7rem;
+  color: #1d4ed8;
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.result {
+  margin-top: 0.45rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.resultRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.7rem;
+  border-bottom: 1px solid #edf2f8;
+  padding-bottom: 0.35rem;
+}
+
+.resultRow:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.resultRow span {
+  color: #334155;
+  font-size: 0.88rem;
+}
+
+.resultRow strong {
+  font-size: 0.92rem;
+  color: #0f172a;
+  text-align: right;
+}
+
+@media (max-width: 420px) {
+  .modeToggle {
+    grid-template-columns: 1fr;
+  }
+}

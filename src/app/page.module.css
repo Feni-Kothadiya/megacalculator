@@ -1,141 +1,130 @@
 .page {
-  --background: #fafafa;
-  --foreground: #fff;
-
-  --text-primary: #000;
-  --text-secondary: #666;
-
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
-  display: flex;
-  min-height: 100vh;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+  padding: 1.4rem 0 2.6rem;
 }
 
-.main {
+.calculatorSection {
+  border-radius: 16px;
+}
+
+.sectionHeading {
   display: flex;
-  min-height: 100vh;
-  width: 100%;
-  max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
+  align-items: flex-end;
   justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+  gap: 0.8rem;
+  margin-bottom: 0.7rem;
 }
 
-.intro {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+.sectionHeading p {
+  color: #0369a1;
+  font-weight: 700;
+  font-size: 0.76rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
+.sectionHeading h1 {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: clamp(1.35rem, 2.1vw, 1.8rem);
+  color: #0f172a;
 }
 
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
+.catalog {
+  margin-top: 1.4rem;
 }
 
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
+.catalogHeading h2 {
+  font-family: var(--font-space-grotesk), sans-serif;
+  color: #0f172a;
+  font-size: clamp(1.3rem, 2vw, 1.8rem);
 }
 
-.ctas {
-  display: flex;
-  flex-direction: row;
+.catalogHeading p {
+  margin-top: 0.2rem;
+  color: #475569;
+  font-size: 0.92rem;
+}
+
+.categoryMasonry {
+  margin-top: 0.8rem;
+  columns: 2;
+  column-gap: 0.85rem;
+}
+
+.categoryCard {
+  break-inside: avoid;
+  display: inline-block;
   width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
+  margin: 0 0 0.85rem;
+  border: 1px solid #dce3ef;
+  border-radius: 12px;
+  padding: 0.9rem;
+  background: #ffffff;
+  box-shadow: 0 10px 20px -20px rgba(15, 23, 42, 0.75);
 }
 
-.ctas a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
-  cursor: pointer;
-  width: fit-content;
-  font-weight: 500;
+.categoryCard h3 {
+  font-family: var(--font-space-grotesk), sans-serif;
+  color: #0f172a;
+  font-size: 0.98rem;
+  margin-bottom: 0.55rem;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.oneColumnList,
+.twoColumnList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+.oneColumnList {
+  display: grid;
+  gap: 0.24rem;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
+.twoColumnList {
+  columns: 2;
+  column-gap: 0.55rem;
+}
+
+.twoColumnList li {
+  break-inside: avoid;
+  margin-bottom: 0.24rem;
+}
+
+.toolLink {
+  display: block;
+  border: 1px solid #e4ebf5;
+  border-radius: 8px;
+  padding: 0.28rem 0.45rem;
+  color: #1e40af;
+  font-size: 0.84rem;
+  line-height: 1.2;
+  background: #f8fbff;
+}
+
+.toolLink:hover {
+  color: #1d4ed8;
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+@media (max-width: 980px) {
+  .categoryMasonry {
+    columns: 1;
   }
 
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
+  .twoColumnList {
+    columns: 1;
   }
 }
 
-@media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
+@media (max-width: 640px) {
+  .calculatorSection {
+    padding: 0.75rem;
   }
 
-  .intro {
-    gap: 16px;
-  }
-
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
-  }
-
-  .page {
-    --background: #000;
-    --foreground: #000;
-
-    --text-primary: #ededed;
-    --text-secondary: #999;
-
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
+  .sectionHeading {
+    align-items: flex-start;
+    flex-direction: column;
   }
 }

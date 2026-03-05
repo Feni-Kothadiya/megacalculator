@@ -1,0 +1,165 @@
+.calculatorCard {
+  width: 100%;
+  max-width: 740px;
+  background: #e7edf4;
+  color: #102743;
+  border: 1px solid #c3d1e0;
+  border-radius: 8px;
+  padding: 0.9rem;
+  box-shadow: 0 20px 34px -30px rgba(15, 23, 42, 0.55);
+}
+
+.header {
+  margin-bottom: 0.65rem;
+}
+
+.header h2 {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.header p {
+  margin-top: 0.22rem;
+  font-size: 0.8rem;
+  color: #445b73;
+}
+
+.screen {
+  border-radius: 3px;
+  background: #2f6399;
+  border: 1px solid #365e86;
+  padding: 0.45rem 0.7rem;
+  margin-bottom: 0.65rem;
+  min-height: 84px;
+  text-align: right;
+}
+
+.screenMeta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #e8f0fa;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.expression {
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #ffffff;
+  margin-top: 0.18rem;
+  overflow-wrap: anywhere;
+}
+
+.answer {
+  margin-top: 0.2rem;
+  color: #dbe7f4;
+  font-size: 0.78rem;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 0.28rem;
+}
+
+.span2 {
+  grid-column: span 2;
+}
+
+.key {
+  border: 1px solid #89a3bf;
+  border-radius: 4px;
+  color: #02172f;
+  font-family: var(--font-space-grotesk), sans-serif;
+  font-weight: 700;
+  font-size: 0.83rem;
+  min-height: 40px;
+  cursor: pointer;
+  transition: filter 0.15s ease, transform 0.15s ease;
+}
+
+.key:hover {
+  filter: brightness(0.97);
+}
+
+.key:active {
+  transform: translateY(1px);
+}
+
+.functionKey {
+  background: #dbe5f1;
+}
+
+.numberKey {
+  background: #b9cee4;
+}
+
+.operatorKey {
+  background: #c6d7e7;
+}
+
+.actionKey {
+  background: #d4dee8;
+}
+
+.memoryKey {
+  background: #dce5ee;
+}
+
+.equalKey {
+  background: #a3bfd9;
+}
+
+.angleCell {
+  min-height: 40px;
+  border: 1px solid #89a3bf;
+  border-radius: 4px;
+  background: #dce6f1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.angleCell label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+.angleCell input {
+  accent-color: #e11d48;
+}
+
+@media (max-width: 960px) {
+  .keypad {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .span2 {
+    grid-column: span 5;
+  }
+
+  .key,
+  .angleCell {
+    min-height: 42px;
+  }
+}
+
+@media (max-width: 580px) {
+  .calculatorCard {
+    max-width: 100%;
+    padding: 0.7rem;
+  }
+
+  .expression {
+    font-size: 1.45rem;
+  }
+}
